@@ -1,6 +1,6 @@
 # Ivan.dev — Portafolio Web
 
-Portafolio web personal desarrollado con **HTML5**, **CSS3** (con **Tailwind CSS** y estilos personalizados en `styles.css`) y **JavaScript** puro. Cuenta con modo oscuro y claro, filtrado dinámico de proyectos, modal de detalles técnicos, descarga de CV y accesos directos de contacto.
+Portafolio web personal desarrollado con **HTML5**, **CSS3** (con **CSS** y estilos personalizados en `styles.css`) y **JavaScript** puro. Cuenta con modo oscuro y claro, filtrado dinámico de proyectos, modal de detalles técnicos, descarga de CV y accesos directos de contacto.
 
 ## Sobre mí
 
